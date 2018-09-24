@@ -2,25 +2,13 @@
 [Here](https://social-cartography.github.io/social-cartography) is a link to the working demonstration. There are several ways you can use this software, depending on your use case. 
 
 ## First Names@Last Name
-The family tree maker. You will quickly see that women play a special place in our relationships, as they are more socially mobile. Consider the following story. 
-My mother and my father had my brother and I.
-* `Susanne@Moore`
-* `Ronald@Moore`
-* `Joshua@Moore`
-* `Nicholas@Moore`
+This format acts as sort of a family tree maker. It is suitable for small groups of people, typical families should work, dynasties might require some tweaking. Just enter the first names and the last name of everyone (come to think of it I, II, III would mess up the naming system here, I honestly don't know how to handle that case right now.)
 
-Susanne used to be called Dressel, her parents are Ruth and Kurt Dressel
-* `Susanne@Dressel`
-* `Kurt@Dressel`
-* `Ruth@Dressel`
+As you enter current and former last names, assuming the tradition that someone accepts someone else's name, you get a sense of whose in your family. Don't go too far back, or things will get crowded, but I intend to add support for date ranges. 
 
-My mom married my stepfather, Kevin
-* `Kevin@Lehmkuhl`
-* `Susanne@Lehmkuhl`
+## Person@Sub@Organization
+Not supported yet, possibly the next thing I'll work on. It would just assume anything following an at is a group. 
 
-Kevin has children of his own. 
-* `John@Lehmkuhl`
-* `Jimmy@Lehmkuhl`
-* `Devin@Lehmkuhl`
+## Basically: Part@Composite
+This goes both ways. in the micro and in the macro. Just be sure to give everything you need to unique names for now.  - Ronald Moore would have liked this. 
 
-And this is the gist of it, until I come up with something more complicated. 
