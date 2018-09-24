@@ -7,11 +7,9 @@ This format acts as sort of a family tree maker. It is suitable for small groups
 ## First Names Last Name@Group Name
 You can make up anything here. For clarity, I recommend using full names instead of acronyms, and leaving parts of the identifier marking a superordinate to its own group. For example, Nevada, US should be entered as 
 
-```
-Joshua Moore@North Las Vegas
-North Las Vegas@Nevada
-Nevada@United States
-```
+* Joshua Moore@North Las Vegas
+* North Las Vegas@Nevada
+* Nevada@United States
 
 Unfortunately, there is a limitation on the amount of vertices and edges that can be simultaneously displayed, but I'm currently working on that.
 
@@ -21,7 +19,7 @@ As you enter current and former last names, assuming the tradition that someone 
 Not supported yet, possibly the next thing I'll work on. It would just assume anything following an at is a group. 
 
 ## Basically: Part@Composite
-This goes both ways. in the micro and in the macro. Just be sure to give everything you need to unique names for now.  - Ronald Moore would have liked this. 
+This goes both ways. in the micro and in the macro. Just be sure to give everything you need to unique names for now.  - Ronald Moore would have liked this. RIP.
 
 ## This is awesome, how can I help?
 Email me at [joshua.moore@social-cartography.net](mailto:joshua.moore@social-cartography.net)
