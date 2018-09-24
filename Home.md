@@ -14,7 +14,7 @@ You can make up anything here. For clarity, I recommend using full names instead
 
 Unfortunately, there is a limitation on the amount of vertices and edges that can be simultaneously displayed, but I'm currently working on that.
 
-As you enter current and former last names, assuming the tradition that someone accepts someone else's name, you get a sense of whose in your family. Don't go too far back, or things will get crowded, but I intend to add support for date ranges. 
+As you enter current and former last names, assuming the tradition that someone accepts someone else's name, you get a sense of whose in your family. Don't go too far back, or things will get crowded, but I intend to add support for date ranges to overcome that. 
 
 ## Person@Sub@Organization
 Not supported yet, possibly the next thing I'll work on. It would just assume anything following an at is a group. 
