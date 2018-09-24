@@ -22,8 +22,13 @@ Not supported yet, possibly the next thing I'll work on. It would just assume an
 ### Basically: Part@Composite
 This goes both ways. in the micro and in the macro. Just be sure to give everything you need to unique names for now.  - Ronald Moore would have liked this. RIP.
 
+## The File Menu
+You might have noticed the words File and Info. Click on them, they behave like what is called an accordion. Under File, you can either save your work to a filename of your choosing (It's a text file containing json, so I go with the convention .sc.json, but you are free to go with whatever.), or import a file you have available on your hard drive. 
+
 ## Privacy
 Nothing you do here is saved by me, once you access the page, which of course can and is logged somewhere, you can do as you please within the confines of this web page. Nothing you type in the search box is sent to a server by me. I don't know what everyone else is up to, but if in doubt, just download the source and install it on your favorite web server.
 
-### This is awesome, how can I help?
-Email me at [joshua.moore@social-cartography.net](mailto:joshua.moore@social-cartography.net)
+## This is awesome, how can I help?
+## I have questions.
+## This makes me angry!
+Email me at [joshua.moore@social-cartography.net](mailto:joshua.moore@social-cartography.net)!
