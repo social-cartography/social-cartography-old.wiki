@@ -10,6 +10,7 @@ You can make up anything here. For clarity, I recommend using full names instead
 * Joshua Moore@North Las Vegas
 * North Las Vegas@Nevada
 * Nevada@United States
+* United States@Earth
 
 Unfortunately, there is a limitation on the amount of vertices and edges that can be simultaneously displayed, but I'm currently working on that.
 
