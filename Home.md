@@ -4,7 +4,7 @@
 ## First Names@Last Name
 This format acts as sort of a family tree maker. It is suitable for small groups of people, typical families should work, dynasties might require some tweaking. Just enter the first names and the last name of everyone (come to think of it I, II, III would mess up the naming system here, I honestly don't know how to handle that case right now.)
 
-## First Names Last Name@Group Name
+## Full Name@Group Name
 You can make up anything here. For clarity, I recommend using full names instead of acronyms, and leaving parts of the identifier marking a superordinate to its own group. For example, Nevada, US should be entered as 
 
 * Joshua Moore@North Las Vegas
