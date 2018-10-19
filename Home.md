@@ -1,5 +1,9 @@
 # Social Cartography
-[Here](https://social-cartography.github.io/social-cartography) is a link to the working demonstration. There are several ways you can use this software, depending on your use case. 
+[Here](https://social-cartography.github.io/social-cartography) is a link to the working demonstration. 
+
+## Background
+Social Cartography is a story telling tool. It's not done yet, because it still needs a way to represent time, but it's under active development, as of 2018-10-18. 
+
 ## Input Formats
 ### First Names@Last Name
 This format acts as sort of a family tree maker. It is suitable for small groups of people, typical families should work, dynasties might require some tweaking. Just enter the first names and the last name of everyone (come to think of it I, II, III would mess up the naming system here, I honestly don't know how to handle that case right now.)
@@ -20,7 +24,7 @@ As you enter current and former last names, assuming the tradition that someone 
 Not supported yet, possibly the next thing I'll work on. It would just assume anything following an at is a group. 
 
 ### Basically: Part@Composite
-This goes both ways. in the micro and in the macro. Just be sure to give everything you need to unique names for now.  - Ronald Moore would have liked this. RIP.
+This goes both ways. in the micro and in the macro. Just be sure to give everything you need to unique names for now. 
 
 ## The File Menu
 You might have noticed the words File and Info. Click on them, they behave like what is called an accordion. Under File, you can either save your work to a filename of your choosing (It's a text file containing json, so I go with the convention .sc.json, but you are free to go with whatever.), or import a file you have available on your hard drive. 
