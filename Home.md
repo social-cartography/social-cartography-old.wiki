@@ -31,8 +31,3 @@ You might have noticed the words File and Info. Click on them, they behave like 
 
 ## Privacy
 Nothing you do here is saved by me, once you access the page, which of course can and is logged somewhere, you can do as you please within the confines of this web page. Nothing you type in the search box is sent to a server by me. I don't know what everyone else is up to, but if in doubt, just download the source and install it on your favorite web server.
-
-## This is awesome, how can I help?
-## I have questions.
-## This makes me angry!
-Email me at [joshua.moore@social-cartography.net](mailto:joshua.moore@social-cartography.net)!
