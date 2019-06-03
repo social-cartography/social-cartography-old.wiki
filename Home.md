@@ -2,11 +2,11 @@
 [Here](https://social-cartography.github.io/social-cartography) is a link to the working demonstration. 
 
 ## Background
-Social Cartography is a story telling tool. It's not done yet, because it still needs a way to represent time, but it's under active development, as of 2018-10-18. 
+Social Cartography is a story telling tool. It lets you tell a story about a group of people, how they are related to each other, (current version), and how their relationships change over time. This is achieved in an abstract way, arising from prior difficulties in conveying the regraphed nature of our online existences. 
 
 ## Input Formats
 ### First Names@Last Name
-This format acts as sort of a family tree maker. It is suitable for small groups of people, typical families should work, dynasties might require some tweaking. Just enter the first names and the last name of everyone (come to think of it I, II, III would mess up the naming system here, I honestly don't know how to handle that case right now.)
+This format acts as sort of a family tree maker. It is suitable for small groups of people, typical families should work, dynasties might require some tweaking. To begin, start with yourself. Enter YourFirstNames@YourLastNames and hit Enter. You should see three cubes appear: One for the group "YourLastNames" one for you, and one for your role in that group. I've decided to break up reality that way, because adding more elements serves to space out the graph, alleviating the 3D occlusion problem in large graphs. 
 
 ### Full Name@Group Name
 You can make up anything here. For clarity, I recommend using full names instead of acronyms, and leaving parts of the identifier marking a superordinate to its own group. For example, Nevada, US should be entered as 
