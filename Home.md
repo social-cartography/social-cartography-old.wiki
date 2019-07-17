@@ -1,5 +1,5 @@
 # Social Cartography
-[Here](https://social-cartography.github.io/social-cartography) is a link to the working demonstration. 
+[Here](https://leudla.net) is a link to the working demonstration. 
 
 ## Background
 Social Cartography is a story telling tool. It lets you tell a story about a group of people, how they are related to each other, (current version), and how their relationships change over time. This is achieved in an abstract way, arising from prior difficulties in conveying the regraphed nature of our online existences. 
